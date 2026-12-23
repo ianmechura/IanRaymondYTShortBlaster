@@ -34,6 +34,12 @@ The purpose is Ian's music career. This is original music, so do not chase click
 - Title in use: `Why Does Everything Have to Suck So Much? #countrymusic #americana #bluegrass #originalmusic`
 - Keep the channel's default description. Audience: not made for kids. Visibility: public.
 
+## Messaging for the outlaw-leaning songs (set by Ian Dec 23)
+- For songs that lean outlaw country, such as World vs. Me, support Ian's message with on-screen text and titles: the new Nashville "outlaw" acts are not much different from the rest of Nashville, and Ian is the real thing.
+- Two versions: them compared with Ian, and Nashville vs. Texas.
+- Use lines from the song as the proof. Use only facts about Ian's life that he has given. Do not name individual artists unless he says to.
+- Other songs keep their own tone. Batch B4 (Dec 23) went out without this messaging.
+
 ## Judging results
 - At least 3 tries before calling a format good or bad, on different days when possible. YouTube sometimes hands a Short a bad test group.
 - Wait, observe, then decide. Do not act on a Short's numbers until it has been public at least 18 hours.
