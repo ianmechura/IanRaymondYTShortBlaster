@@ -11,6 +11,8 @@ The purpose is Ian's music career. This is original music, so do not chase click
 - Target 20 Shorts a day, spread across the day.
 - Rough mix: 10 proven hooks, 6 new looks or lyrics from songs already working, 4 tests.
 - Repetition is the strategy, like radio rotation. Reuse, recut, mirror and restyle freely.
+- Set by Ian Dec 23: never fill a day with one song or one video. Use at least 4 different songs from different videos, about 5 clips each, and alternate them.
+- Set by Ian Dec 23: clips run about 14 to 30 seconds, long enough to matter. Batch B2 (4 to 10 seconds, one song, one video) got almost no reach after the first few.
 - YouTube accepts 15 files per upload. It also has a daily upload cap; the number for this channel is not known yet.
 
 ## VEED project names
@@ -36,7 +38,6 @@ The purpose is Ian's music career. This is original music, so do not chase click
 - At least 3 tries before calling a format good or bad, on different days when possible. YouTube sometimes hands a Short a bad test group.
 - Wait, observe, then decide. Do not act on a Short's numbers until it has been public at least 18 hours.
 - The main goal is getting Ian's music heard and growing a channel for it. Track average listen time and subscribers alongside views.
-- Open question from Dec 22: Ian's guess is that 14 to 30 seconds is a better length. Batch B2 was mostly 4 to 5 seconds. Decide after the numbers are in.
 - Daily numbers guide small content choices. Weekly totals guide direction, and Ian decides those with Claude.
 - Compare formats by the median, not the average.
 
@@ -57,6 +58,11 @@ The purpose is Ian's music career. This is original music, so do not chase click
 YouTube's upload window blocks typing in other boxes. Cut lists must be set with script, not typed.
 VEED serves video files only to its own pages, so cutting happens there.
 Claude cannot hear audio. Cut points come from captions and the waveform, so ask Ian about anything doubtful.
+
+## Cutting speed
+- Cut in the tab Chrome is showing, one song at a time: about 1 minute per 20-second clip. Background tabs and parallel cutting are several times slower.
+- The Studio date picker defaults to tomorrow. Set the date as well as the time.
+- Run long Studio steps in the background of the page and poll, because a single long call can time out.
 
 ## Later (Ian asked for these on Dec 22, 2026. Do not start until he says so.)
 1. Send the same videos to TikTok.
