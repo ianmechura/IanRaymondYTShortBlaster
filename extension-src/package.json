@@ -1,0 +1,7 @@
+{
+  "name": "veed-to-youtube-cutter",
+  "private": true,
+  "scripts": { "build": "esbuild cutter.src.js --bundle --format=iife --target=chrome120 --minify --legal-comments=eof --outfile=../extension/cutter.js" },
+  "dependencies": { "mediabunny": "1.66.8" },
+  "devDependencies": { "esbuild": "0.28.2" }
+}

@@ -1,0 +1,7 @@
+node_modules/
+*.mp4
+*.mov
+*.webm
+*.wav
+*.zip
+.env*

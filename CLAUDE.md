@@ -1,0 +1,65 @@
+# Ian Raymond YouTube Shorts operation
+
+Read this first, then `log/shorts.csv`. Every rule here was set by Ian in chat on Dec 22, 2026.
+
+## Goal
+120,000 lifetime channel views by January 12, 2027. Starting point: 90,382 through December 20, 2026.
+Checkpoints: 100,000 on December 29 (first weekly review) and 110,000 on January 5.
+The purpose is Ian's music career. This is original music, so do not chase clicks with unrelated content.
+
+## Volume
+- Target 20 Shorts a day, spread across the day.
+- Rough mix: 10 proven hooks, 6 new looks or lyrics from songs already working, 4 tests.
+- Repetition is the strategy, like radio rotation. Reuse, recut, mirror and restyle freely.
+- YouTube accepts 15 files per upload. It also has a daily upload cap; the number for this channel is not known yet.
+
+## VEED project names
+| Starts with | Meaning |
+|---|---|
+| NEW | Raw content from Ian. Cut it first, then rename it DONE. |
+| DONE | Already used. May be cut from again. |
+| IGNORE | Never open, cut, rename or post. Always wins. |
+| B1, B2... | Cuts made by Claude. |
+
+- Use nothing created before September 22, 2026, unless Ian marked it NEW. If the creation date cannot be confirmed, skip it.
+- Also skip: the 7:51 video from Dec 18, the two Dec 13 "Guitar and Vocals" / "Guitar Parts" projects, and the Dec 21 Dan's Silverleaf flyer.
+- Work in copies. Never change Ian's own projects, apart from renaming NEW to DONE.
+
+## Posting
+- Ian said to publish Shorts cut from his songs, as public, to his own YouTube channel without asking about each one. He reviews afterward and takes down what he does not like.
+- That covers nothing else. Ask before spending money, deleting anything, changing account settings, or posting anywhere else.
+- Never reply to fans as Ian. Draft replies for him to send.
+- Title in use: `Why Does Everything Have to Suck So Much? #countrymusic #americana #bluegrass #originalmusic`
+- Keep the channel's default description. Audience: not made for kids. Visibility: public.
+
+## Judging results
+- At least 3 tries before calling a format good or bad, on different days when possible. YouTube sometimes hands a Short a bad test group.
+- Daily numbers guide small content choices. Weekly totals guide direction, and Ian decides those with Claude.
+- Compare formats by the median, not the average.
+
+## What the data showed (Shorts from July 5 to December 19, 2026)
+- 14 seconds or less: 13 of 14 reached 1,000 views, average 1,543.
+- 15 to 25 seconds: average 957. 26 to 36 seconds: average 624. Over 36 seconds: average 210.
+- Most of the shortest ones ran in July and August, so length and season are mixed together.
+- Related-video links on Shorts get about 1 click per 2,000 views. Do not build around them.
+- Full videos brought 5 subscribers from 429 views in 28 days. Shorts brought 2 from about 8,300.
+
+## How a Short gets made
+1. Render the source in VEED, which opens a `/view/` page.
+2. On that page, paste a cut list into the extension box and press **Cut batch**.
+3. In YouTube Studio, open Create > Upload videos and press **Load queue**.
+4. Fill in the details and publish or schedule.
+5. Add a row to `log/shorts.csv`.
+
+YouTube's upload window blocks typing in other boxes. Cut lists must be set with script, not typed.
+VEED serves video files only to its own pages, so cutting happens there.
+Claude cannot hear audio. Cut points come from captions and the waveform, so ask Ian about anything doubtful.
+
+## Files
+- `log/shorts.csv`: every Short posted by this operation
+- `log/views.csv`: view counts by date
+- `cuts/`: cut lists, one file per batch, and the format in `cuts/README.md`
+- `songs/`: lyrics and timings
+- `extension/`: the Chrome extension Ian loads. `extension-src/`: source for its cutter.
+
+Keep videos, passwords and keys out of this repo.

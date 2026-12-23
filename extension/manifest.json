@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "VEED to YouTube Loader",
+  "version": "1.2.0",
+  "description": "Cuts and queues videos from your VEED pages and loads them into the YouTube Studio upload window.",
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    { "matches": ["https://www.veed.io/*", "https://veed.io/*"], "js": ["cutter.js", "veed.js"], "run_at": "document_idle" },
+    { "matches": ["https://studio.youtube.com/*"], "js": ["studio.js"], "run_at": "document_idle" }
+  ]
+}
