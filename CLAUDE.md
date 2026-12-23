@@ -34,6 +34,9 @@ The purpose is Ian's music career. This is original music, so do not chase click
 
 ## Judging results
 - At least 3 tries before calling a format good or bad, on different days when possible. YouTube sometimes hands a Short a bad test group.
+- Wait, observe, then decide. Do not act on a Short's numbers until it has been public at least 18 hours.
+- The main goal is getting Ian's music heard and growing a channel for it. Track average listen time and subscribers alongside views.
+- Open question from Dec 22: Ian's guess is that 14 to 30 seconds is a better length. Batch B2 was mostly 4 to 5 seconds. Decide after the numbers are in.
 - Daily numbers guide small content choices. Weekly totals guide direction, and Ian decides those with Claude.
 - Compare formats by the median, not the average.
 
@@ -54,6 +57,10 @@ The purpose is Ian's music career. This is original music, so do not chase click
 YouTube's upload window blocks typing in other boxes. Cut lists must be set with script, not typed.
 VEED serves video files only to its own pages, so cutting happens there.
 Claude cannot hear audio. Cut points come from captions and the waveform, so ask Ian about anything doubtful.
+
+## Later (Ian asked for these on Dec 22, 2026. Do not start until he says so.)
+1. Send the same videos to TikTok.
+2. Send only the best performers to Instagram.
 
 ## Files
 - `log/shorts.csv`: every Short posted by this operation
