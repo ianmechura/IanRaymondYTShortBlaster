@@ -7,6 +7,13 @@ Read this first, then `log/shorts.csv`. Every rule here was set by Ian in chat o
 Checkpoints: 100,000 on December 29 (first weekly review) and 110,000 on January 5.
 The purpose is Ian's music career. This is original music, so do not chase clicks with unrelated content.
 
+## PAUSED since Dec 23, 2:38 PM
+Ian stopped posting because YouTube was barely testing new Shorts. Do not post or schedule anything until he says so. Watch what is left, then regroup with him.
+- 19 of the 20 B4 Shorts were deleted at his request. NH4c50ZOSKY stays up.
+- Seen on Dec 23: Shorts published live on the evening of Dec 22 got 327 to 1,100 views (one got 8). Scheduled ones released from 8:30 AM on got 0 to 9. Ian's own two were slow too. Volume, scheduling or both could be the cause. Not known.
+- Ian's normal pattern: a Short enters the feed within 15 minutes and peaks by about 3 hours.
+- Idea for the restart: one Short, published live, and compare with that pattern.
+
 ## Volume
 - Target 20 Shorts a day, spread across the day.
 - Rough mix: 10 proven hooks, 6 new looks or lyrics from songs already working, 4 tests.
