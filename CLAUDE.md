@@ -38,6 +38,8 @@ The purpose is Ian's music career. This is original music, so do not chase click
 - For songs that lean outlaw country, such as World vs. Me, support Ian's message with on-screen text and titles: the new Nashville "outlaw" acts are not much different from the rest of Nashville, and Ian is the real thing.
 - Two versions: them compared with Ian, and Nashville vs. Texas.
 - Use lines from the song as the proof. Use only facts about Ian's life that he has given. Do not name individual artists unless he says to.
+- Aim at the singers as a group, not by name. If one of them answers publicly, Ian wants to lock onto it: tell him right away, draft a reply for him to send, and prepare follow-up Shorts.
+- Read new comments on these Shorts at every numbers check.
 - Other songs keep their own tone. Batch B4 (Dec 23) went out without this messaging.
 
 ## Judging results
