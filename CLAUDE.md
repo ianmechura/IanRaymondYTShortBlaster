@@ -60,7 +60,7 @@ Claude cannot hear audio. Cut points come from captions and the waveform, so ask
 
 ## Later (Ian asked for these on Dec 22, 2026. Do not start until he says so.)
 1. Send the same videos to TikTok.
-2. Send only the best performers to Instagram.
+2. Send only the best performers to Instagram. Instagram is where Ian sends people, so it carries his best image: no tests, no near-duplicates, and he picks what goes up.
 
 ## Files
 - `log/shorts.csv`: every Short posted by this operation
