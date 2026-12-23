@@ -1,0 +1,423 @@
+[
+ {
+  "title": "B2-01",
+  "start": 0.3,
+  "end": 4.95,
+  "name": "Ian Raymond",
+  "lines": [
+   [
+    0.82,
+    "Why does everything"
+   ],
+   [
+    3.22,
+    "have to suck so much?"
+   ]
+  ],
+  "zoom": 1.45,
+  "x": 0.42,
+  "y": 0.36,
+  "bright": 1.12,
+  "contrast": 1.08,
+  "sat": 1.15,
+  "push": 0.12,
+  "style": "block",
+  "capY": 0.68
+ },
+ {
+  "title": "B2-02",
+  "start": 0.3,
+  "end": 4.95,
+  "name": "Ian Raymond",
+  "lines": [
+   [
+    0.82,
+    "Why does everything"
+   ],
+   [
+    3.22,
+    "have to suck so much?"
+   ]
+  ],
+  "bright": 1.12,
+  "contrast": 1.08,
+  "sat": 1.15,
+  "style": "yellow",
+  "capY": 0.66
+ },
+ {
+  "title": "B2-03",
+  "start": 5.9,
+  "end": 9.98,
+  "name": "Ian Raymond",
+  "lines": [
+   [
+    6.22,
+    "Every time you turn around,"
+   ],
+   [
+    7.92,
+    "someone's trying"
+   ],
+   [
+    8.72,
+    "to eat your lunch."
+   ]
+  ],
+  "zoom": 1.45,
+  "x": 0.42,
+  "y": 0.36,
+  "bw": true,
+  "contrast": 1.2,
+  "bright": 1.1,
+  "style": "white",
+  "capY": 0.68
+ },
+ {
+  "title": "B2-04",
+  "start": 5.9,
+  "end": 9.98,
+  "name": "Ian Raymond",
+  "lines": [
+   [
+    6.22,
+    "Every time you turn around,"
+   ],
+   [
+    7.92,
+    "someone's trying"
+   ],
+   [
+    8.72,
+    "to eat your lunch."
+   ]
+  ],
+  "mirror": true,
+  "bright": 1.12,
+  "contrast": 1.08,
+  "sat": 1.15,
+  "style": "yellow",
+  "capY": 0.66
+ },
+ {
+  "title": "B2-05",
+  "start": 10.92,
+  "end": 15.02,
+  "name": "Ian Raymond",
+  "lines": [
+   [
+    11.02,
+    "Like the world is running"
+   ],
+   [
+    12.52,
+    "out of cards to punch."
+   ]
+  ],
+  "zoom": 1.45,
+  "x": 0.42,
+  "y": 0.36,
+  "bright": 1.12,
+  "contrast": 1.08,
+  "sat": 1.15,
+  "style": "white",
+  "capY": 0.68
+ },
+ {
+  "title": "B2-06",
+  "start": 10.92,
+  "end": 15.02,
+  "name": "Ian Raymond",
+  "lines": [
+   [
+    11.02,
+    "Like the world is running"
+   ],
+   [
+    12.52,
+    "out of cards to punch."
+   ]
+  ],
+  "mirror": true,
+  "bright": 1.12,
+  "contrast": 1.08,
+  "sat": 1.15,
+  "style": "block",
+  "capY": 0.66
+ },
+ {
+  "title": "B2-07",
+  "start": 87.35,
+  "end": 92.34,
+  "name": "Ian Raymond",
+  "lines": [
+   [
+    87.52,
+    "But I know there's some"
+   ],
+   [
+    89.22,
+    "jerks that need"
+   ],
+   [
+    90.32,
+    "a kick in the head."
+   ]
+  ],
+  "zoom": 1.45,
+  "x": 0.42,
+  "y": 0.36,
+  "bright": 1.12,
+  "contrast": 1.08,
+  "sat": 1.15,
+  "push": 0.15,
+  "style": "block",
+  "capY": 0.68
+ },
+ {
+  "title": "B2-08",
+  "start": 87.35,
+  "end": 92.34,
+  "name": "Ian Raymond",
+  "lines": [
+   [
+    87.52,
+    "But I know there's some"
+   ],
+   [
+    89.22,
+    "jerks that need"
+   ],
+   [
+    90.32,
+    "a kick in the head."
+   ]
+  ],
+  "bright": 1.12,
+  "contrast": 1.08,
+  "sat": 1.15,
+  "style": "white",
+  "capY": 0.66
+ },
+ {
+  "title": "B2-09",
+  "start": 30.74,
+  "end": 35.4,
+  "name": "Ian Raymond",
+  "lines": [
+   [
+    30.82,
+    "Can't count on 'em"
+   ],
+   [
+    32.12,
+    "for nothing."
+   ],
+   [
+    32.72,
+    "Ain't none"
+   ],
+   [
+    33.62,
+    "worth their salt."
+   ]
+  ],
+  "zoom": 1.45,
+  "x": 0.42,
+  "y": 0.36,
+  "bw": true,
+  "contrast": 1.2,
+  "bright": 1.1,
+  "push": 0.1,
+  "style": "white",
+  "capY": 0.68
+ },
+ {
+  "title": "B2-10",
+  "start": 39.5,
+  "end": 44.89,
+  "name": "Ian Raymond",
+  "lines": [
+   [
+    39.52,
+    "But there's a lot of"
+   ],
+   [
+    41.12,
+    "jackals out there making"
+   ],
+   [
+    42.72,
+    "it harder on me and you."
+   ]
+  ],
+  "bright": 1.12,
+  "contrast": 1.08,
+  "sat": 1.15,
+  "style": "yellow",
+  "capY": 0.66
+ },
+ {
+  "title": "B2-11",
+  "start": 39.5,
+  "end": 44.89,
+  "name": "Ian Raymond",
+  "lines": [
+   [
+    39.52,
+    "But there's a lot of"
+   ],
+   [
+    41.12,
+    "jackals out there making"
+   ],
+   [
+    42.72,
+    "it harder on me and you."
+   ]
+  ],
+  "mirror": true,
+  "zoom": 1.45,
+  "x": 0.42,
+  "y": 0.36,
+  "bright": 1.12,
+  "contrast": 1.08,
+  "sat": 1.15,
+  "style": "white",
+  "capY": 0.68
+ },
+ {
+  "title": "B2-12",
+  "start": 20.3,
+  "end": 29.61,
+  "name": "Ian Raymond",
+  "lines": [
+   [
+    20.52,
+    "Why does everything"
+   ],
+   [
+    22.42,
+    "have to suck so much"
+   ],
+   [
+    25.52,
+    "is because some people."
+   ],
+   [
+    28.12,
+    "It's all their fault."
+   ]
+  ],
+  "bright": 1.12,
+  "contrast": 1.08,
+  "sat": 1.15,
+  "push": 0.2,
+  "style": "block",
+  "capY": 0.66
+ },
+ {
+  "title": "B2-13",
+  "start": 48.85,
+  "end": 57.75,
+  "name": "Ian Raymond",
+  "lines": [
+   [
+    49.12,
+    "Why does everything"
+   ],
+   [
+    51.12,
+    "have to suck so bad?"
+   ],
+   [
+    54.22,
+    "Getting hard to"
+   ],
+   [
+    55.12,
+    "look around without"
+   ],
+   [
+    56.42,
+    "getting sad."
+   ]
+  ],
+  "zoom": 1.45,
+  "x": 0.42,
+  "y": 0.36,
+  "bright": 1.12,
+  "contrast": 1.08,
+  "sat": 1.15,
+  "style": "white",
+  "capY": 0.68
+ },
+ {
+  "title": "B2-14",
+  "start": 73.0,
+  "end": 82.99,
+  "name": "Ian Raymond",
+  "lines": [
+   [
+    73.12,
+    "Is because them people,"
+   ],
+   [
+    75.52,
+    "they should be ashamed."
+   ],
+   [
+    78.52,
+    "They jack everything up"
+   ],
+   [
+    80.32,
+    "and they try to"
+   ],
+   [
+    81.22,
+    "pass on the blame."
+   ]
+  ],
+  "mirror": true,
+  "bright": 1.12,
+  "contrast": 1.08,
+  "sat": 1.15,
+  "style": "yellow",
+  "capY": 0.66
+ },
+ {
+  "title": "B2-15",
+  "start": 0.3,
+  "end": 9.98,
+  "name": "For anyone having a day",
+  "lines": [
+   [
+    0.82,
+    "Why does everything"
+   ],
+   [
+    3.22,
+    "have to suck so much?"
+   ],
+   [
+    6.22,
+    "Every time you turn around,"
+   ],
+   [
+    7.92,
+    "someone's trying"
+   ],
+   [
+    8.72,
+    "to eat your lunch."
+   ]
+  ],
+  "bright": 1.12,
+  "contrast": 1.08,
+  "sat": 1.15,
+  "push": 0.25,
+  "style": "white",
+  "capY": 0.66
+ }
+]

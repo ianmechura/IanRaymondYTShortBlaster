@@ -19,7 +19,7 @@ The purpose is Ian's music career. This is original music, so do not chase click
 | NEW | Raw content from Ian. Cut it first, then rename it DONE. |
 | DONE | Already used. May be cut from again. |
 | IGNORE | Never open, cut, rename or post. Always wins. |
-| B1, B2... | Cuts made by Claude. |
+| B1, B2..., B-SOURCE | Made by Claude. B-SOURCE projects are clean, caption-free full songs to cut from. |
 
 - Use nothing created before September 22, 2026, unless Ian marked it NEW. If the creation date cannot be confirmed, skip it.
 - Also skip: the 7:51 video from Dec 18, the two Dec 13 "Guitar and Vocals" / "Guitar Parts" projects, and the Dec 21 Dan's Silverleaf flyer.
@@ -48,7 +48,7 @@ The purpose is Ian's music career. This is original music, so do not chase click
 1. Render the source in VEED, which opens a `/view/` page.
 2. On that page, paste a cut list into the extension box and press **Cut batch**.
 3. In YouTube Studio, open Create > Upload videos and press **Load queue**.
-4. Fill in the details and publish or schedule.
+4. Fill in the details and schedule a release time. Prefer scheduling over posting live, so nothing depends on being awake.
 5. Add a row to `log/shorts.csv`.
 
 YouTube's upload window blocks typing in other boxes. Cut lists must be set with script, not typed.
