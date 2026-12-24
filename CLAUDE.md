@@ -12,7 +12,8 @@ Ian stopped posting because YouTube was barely testing new Shorts. Do not post o
 - 19 of the 20 B4 Shorts were deleted at his request. NH4c50ZOSKY stays up.
 - Seen on Dec 23: Shorts published live on the evening of Dec 22 got 327 to 1,100 views (one got 8). Scheduled ones released from 8:30 AM on got 0 to 9. Ian's own two were slow too. Volume, scheduling or both could be the cause. Not known.
 - Ian's normal pattern: a Short enters the feed within 15 minutes and peaks by about 3 hours.
-- Idea for the restart: one Short, published live, and compare with that pattern.
+- Dec 24, 10:02 AM: everything released through 7:00 AM Dec 23 entered the feed and kept climbing. The four released from 8:30 AM on never did (2 to 10 views). The 7:00 AM one was scheduled and got tested, so scheduling alone is not the cause.
+- Dec 24: Ian is making and publishing one Short himself as the test of video vs. channel.
 
 ## Volume
 - Target 20 Shorts a day, spread across the day.
